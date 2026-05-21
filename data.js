@@ -1,0 +1,98 @@
+// ============================================================
+// UPDATE YOUR STATS HERE — just edit the numbers and redeploy
+// Last updated: 2026-05-20
+// ============================================================
+
+
+const PROFILE = {
+  name: "Jimmy Maio",
+  handle: "@notjimmymaio",
+  location: "Washington, D.C.",
+  photo: "https://beacons.ai/notjimmymaio/photo", // replace with your hosted photo URL
+  tags: ["Education", "News & Politics", "Technology & Science"],
+  email: "hello@jimmymaio.com",
+  bio: "I create content on culture, economy, and even food.",
+  lastUpdated: "2026-05-20",
+};
+
+const SOCIALS = {
+  instagram: {
+    url: "https://instagram.com/notjimmymaio",
+    handle: "@notjimmymaio",
+    followers: 110600,
+    icon: "instagram",
+  },
+  tiktok: {
+    url: "https://tiktok.com/@notjimmymaio",
+    handle: "@notjimmymaio",
+    followers: 175500,
+    icon: "tiktok",
+  },
+  youtube: {
+    url: "https://youtube.com/@notjimmymaio",
+    handle: "@notjimmymaio",
+    followers: 32100,
+    icon: "youtube",
+  },
+  facebook: {
+    url: "https://www.facebook.com/201960980834a",
+    handle: "notjimmymaio",
+    followers: 4400,
+    icon: "facebook",
+  },
+  threads: {
+    url: "https://threads.net/@notjimmymaio",
+    handle: "@notjimmymaio",
+    followers: 1900,
+    icon: "threads",
+  },
+};
+
+const TOTAL_FOLLOWERS = 324500;
+
+const RATES = [
+  {
+    platform: "Instagram",
+    price: "$2,500",
+    note: "Based on recommended rates of a channel my size and engagement",
+  },
+  {
+    platform: "YouTube",
+    price: "$1,500",
+    note: "Based on recommended rates of a channel my size and engagement",
+  },
+  {
+    platform: "TikTok",
+    price: "$2,000",
+    note: "Based on recommended rates of a channel my size and engagement",
+  },
+];
+
+const BRAND_PARTNERS = [
+  { name: "PBB", logo: null, color: "#6C5CE7" },
+  { name: "Kaishi", logo: null, color: "#00B894" },
+  { name: "DairyPill", logo: null, color: "#E17055" },
+  { name: "COURIER", logo: null, color: "#2D3436" },
+  { name: "Tabelog", logo: null, color: "#D63031" },
+];
+
+const CASE_STUDIES = [
+  {
+    title: "PBB",
+    subtitle: "Highlight culture",
+    image: null,
+    color: "#6C5CE7",
+  },
+  {
+    title: "Tabelog",
+    subtitle: "Food App",
+    image: null,
+    color: "#D63031",
+  },
+  {
+    title: "notjimmymaio",
+    subtitle: "Local news",
+    image: null,
+    color: "#0984E3",
+  },
+];
