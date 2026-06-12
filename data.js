@@ -35,7 +35,7 @@ const SOCIALS = {
     icon: "youtube",
   },
   facebook: {
-    url: "https://www.facebook.com/201960980834a",
+    url: "https://www.facebook.com/profile.php?id=61557535934637",
     handle: "notjimmymaio",
     followers: 4400,
     icon: "facebook",
@@ -69,16 +69,16 @@ const RATES = [
 ];
 
 const BRAND_PARTNERS = [
-  { name: "PBB", logo: null, color: "#6C5CE7" },
-  { name: "Kaishi", logo: null, color: "#00B894" },
-  { name: "DairyPill", logo: null, color: "#E17055" },
-  { name: "COURIER", logo: null, color: "#2D3436" },
-  { name: "Tabelog", logo: null, color: "#D63031" },
+  { name: "PBS", logo: null, color: "#6C5CE7", url: "https://www.pbs.org" },
+  { name: "Kalshi", logo: null, color: "#00B894", url: "https://kalshi.com/" },
+  { name: "DairyPill", logo: null, color: "#E17055", url: "https://dairypill.com" },
+  { name: "Dogwood", logo: null, color: "#2D3436", url: "https://vadogwood.com/" },
+  { name: "Tabelog", logo: null, color: "#D63031", url: "https://tabelog.com/en/" },
 ];
 
 const CASE_STUDIES = [
   {
-    title: "PBB",
+    title: "PBS",
     subtitle: "Highlight culture",
     image: null,
     color: "#6C5CE7",

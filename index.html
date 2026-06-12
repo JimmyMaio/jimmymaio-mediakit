@@ -3,11 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>@notjimmymaio — Media Kit</title>
+  <title>Jimmy Maio — Media Kit</title>
   <meta name="description" content="Media kit for @notjimmymaio — culture, economy, and food content creator based in Washington, D.C." />
-  <meta property="og:title" content="@notjimmymaio — Media Kit" />
+  <meta property="og:title" content="Jimmy Maio — Media Kit" />
   <meta property="og:description" content="324.5k+ followers across platforms. Let's collaborate." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://jimmymaio.com/" />
+  <meta property="og:image" content="https://jimmymaio.com/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Jimmy Maio — Media Kit" />
+  <meta name="twitter:description" content="324.5k+ followers across platforms. Let's collaborate." />
+  <meta name="twitter:image" content="https://jimmymaio.com/og-image.jpg" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -19,14 +29,16 @@
       --bg: #0a0a0f;
       --surface: #13131a;
       --surface2: #1a1a24;
-      --border: #2a2a3a;
+      --border: #262636;
+      --border-soft: rgba(255, 255, 255, 0.06);
       --text: #f0f0f5;
-      --text2: #a0a0b5;
+      --text2: #9d9db2;
       --accent: #4f8cff;
       --accent2: #6c5ce7;
       --green: #00d68f;
-      --green-bg: rgba(0, 214, 143, 0.1);
       --gradient: linear-gradient(135deg, #4f8cff, #6c5ce7);
+      --radius: 18px;
+      --shadow: 0 10px 40px rgba(0, 0, 0, 0.35);
     }
 
     html { scroll-behavior: smooth; }
@@ -46,128 +58,155 @@
       left: -50%;
       width: 200%;
       height: 200%;
-      background: radial-gradient(ellipse at 20% 50%, rgba(79, 140, 255, 0.06) 0%, transparent 50%),
-                  radial-gradient(ellipse at 80% 20%, rgba(108, 92, 231, 0.06) 0%, transparent 50%),
-                  radial-gradient(ellipse at 50% 80%, rgba(0, 214, 143, 0.03) 0%, transparent 50%);
+      background: radial-gradient(ellipse at 20% 0%, rgba(79, 140, 255, 0.08) 0%, transparent 45%),
+                  radial-gradient(ellipse at 80% 20%, rgba(108, 92, 231, 0.07) 0%, transparent 45%),
+                  radial-gradient(ellipse at 50% 90%, rgba(0, 214, 143, 0.04) 0%, transparent 50%);
       z-index: -1;
-      animation: bgShift 20s ease-in-out infinite alternate;
+      pointer-events: none;
     }
 
-    @keyframes bgShift {
-      0% { transform: translate(0, 0); }
-      100% { transform: translate(-5%, -3%); }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    /* NAV */
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 0;
     }
 
-    .container {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 24px;
+    .nav-brand {
+      font-weight: 800;
+      font-size: 1rem;
+      letter-spacing: -0.01em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
     }
+
+    .nav-brand .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--gradient);
+    }
+
+    .nav-cta {
+      padding: 9px 22px;
+      border-radius: 10px;
+      background: var(--surface2);
+      border: 1px solid var(--border-soft);
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.85rem;
+      text-decoration: none;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .nav-cta:hover { border-color: var(--accent); transform: translateY(-1px); }
 
     /* HERO */
     .hero {
-      padding: 60px 0 40px;
+      padding: 48px 0 56px;
       display: flex;
-      gap: 40px;
-      align-items: flex-start;
+      gap: 48px;
+      align-items: center;
       flex-wrap: wrap;
     }
 
-    .hero-photo {
-      width: 260px;
-      height: 300px;
-      border-radius: 16px;
-      object-fit: cover;
-      border: 2px solid var(--border);
-      background: var(--surface);
+    .hero-photo-wrap {
+      position: relative;
       flex-shrink: 0;
+      padding: 4px;
+      border-radius: 24px;
+      background: var(--gradient);
     }
 
-    .hero-info { flex: 1; min-width: 260px; }
+    .hero-photo {
+      display: block;
+      width: 264px;
+      height: 312px;
+      border-radius: 20px;
+      object-fit: cover;
+      background: var(--surface);
+    }
+
+    .hero-info { flex: 1; min-width: 280px; }
+
+    .hero-eyebrow {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
 
     .hero-info h1 {
-      font-size: 2.2rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
+      font-size: 2.6rem;
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    .hero-handle {
+      font-size: 1.05rem;
+      font-weight: 600;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-top: 4px;
+      display: inline-block;
     }
 
     .hero-location {
       color: var(--text2);
-      font-size: 0.95rem;
-      margin-top: 4px;
+      font-size: 0.92rem;
+      margin-top: 10px;
       display: flex;
       align-items: center;
       gap: 6px;
     }
 
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 16px;
-    }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
 
     .tag {
       padding: 6px 14px;
       border-radius: 20px;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 600;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       color: var(--text2);
       background: var(--surface);
       letter-spacing: 0.02em;
     }
 
-    .total-followers { margin-top: 24px; }
-
-    .total-followers-label {
-      font-size: 0.7rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
+    .hero-bio {
+      margin-top: 18px;
       color: var(--text2);
-      font-weight: 600;
+      font-size: 1rem;
+      max-width: 460px;
     }
 
-    .total-followers-number {
-      font-size: 2.8rem;
-      font-weight: 900;
-      background: var(--gradient);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-      line-height: 1.1;
-    }
-
-    .follower-breakdown {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-top: 8px;
-    }
-
-    .follower-breakdown span {
-      font-size: 0.85rem;
-      color: var(--text2);
+    .hero-actions {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 16px;
+      margin-top: 26px;
+      flex-wrap: wrap;
     }
 
-    .follower-breakdown svg { width: 16px; height: 16px; fill: var(--text2); }
-
-    /* CTA */
-    .cta-section { margin-top: 32px; }
-    .cta-section p { font-size: 0.9rem; color: var(--text2); }
-    .cta-section h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 4px; }
-
     .cta-btn {
-      display: inline-block;
-      margin-top: 16px;
-      padding: 14px 48px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 36px;
       background: var(--gradient);
       color: white;
+      font-family: inherit;
       font-weight: 700;
-      font-size: 1rem;
+      font-size: 0.98rem;
       border: none;
       border-radius: 12px;
       cursor: pointer;
@@ -177,96 +216,154 @@
 
     .cta-btn:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 30px rgba(79, 140, 255, 0.3);
+      box-shadow: 0 10px 32px rgba(79, 140, 255, 0.35);
     }
 
-    /* SECTIONS */
-    .section {
-      padding: 48px 0;
-      border-top: 1px solid var(--border);
+    .hero-email {
+      color: var(--text2);
+      font-size: 0.9rem;
+      text-decoration: none;
+      border-bottom: 1px dashed var(--border);
+      transition: color 0.2s;
     }
 
-    .section-label {
-      font-size: 0.7rem;
+    .hero-email:hover { color: var(--text); }
+
+    /* STATS BAND */
+    .stats-band {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .stats-band-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .total-followers-label {
+      font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.12em;
       color: var(--text2);
-      font-weight: 600;
-      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .total-followers-number {
+      font-size: 2.6rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      background: var(--gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      line-height: 1.1;
+    }
+
+    .stats-updated { font-size: 0.75rem; color: var(--text2); }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 12px;
+    }
+
+    .platform-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 16px;
+      border-radius: 14px;
+      background: var(--surface2);
+      border: 1px solid var(--border-soft);
+      text-decoration: none;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .platform-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .platform-card svg { width: 18px; height: 18px; fill: var(--text2); }
+    .platform-card .count { font-size: 1.25rem; font-weight: 800; color: var(--text); }
+    .platform-card .label { font-size: 0.72rem; color: var(--text2); font-weight: 500; }
+
+    /* SECTIONS */
+    .section { padding: 56px 0 0; }
+
+    .section-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 22px;
     }
 
     /* ABOUT */
     .about-text {
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       color: var(--text);
       line-height: 1.7;
-      max-width: 600px;
+      max-width: 620px;
     }
-
-    .about-email { margin-top: 12px; color: var(--text2); }
-    .about-email a { color: var(--accent); text-decoration: none; }
-    .about-email a:hover { text-decoration: underline; }
 
     /* BRAND PARTNERS */
-    .partners-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
+    .partners-grid { display: flex; flex-wrap: wrap; gap: 12px; }
 
-    .partner {
-      width: 90px;
-      height: 90px;
-      border-radius: 50%;
+    .partner-chip {
+      color: var(--text);
+      text-decoration: none;
       display: flex;
       align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      font-size: 0.8rem;
-      color: white;
-      border: 2px solid var(--border);
+      gap: 10px;
+      padding: 12px 22px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      font-weight: 700;
+      font-size: 0.92rem;
       transition: transform 0.2s, border-color 0.2s;
-      cursor: default;
     }
 
-    .partner:hover { transform: scale(1.08); border-color: var(--accent); }
+    .partner-chip:hover { transform: translateY(-2px); border-color: var(--accent); }
 
-    .partner-label {
-      text-align: center;
-      font-size: 0.75rem;
-      color: var(--text2);
-      margin-top: 6px;
-      width: 90px;
+    .partner-chip .swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      flex-shrink: 0;
     }
-
-    .partner-wrap { display: flex; flex-direction: column; align-items: center; }
 
     /* CASE STUDIES */
     .cases-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+      gap: 18px;
     }
 
     .case-card {
-      border-radius: 16px;
+      border-radius: var(--radius);
       overflow: hidden;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-soft);
       background: var(--surface);
-      transition: transform 0.2s, border-color 0.3s;
-      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
     }
 
     .case-card:hover { transform: translateY(-4px); border-color: var(--accent); }
 
     .case-thumb {
-      height: 160px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 2rem;
-      font-weight: 800;
-      color: white;
+      height: 110px;
       position: relative;
     }
 
@@ -274,118 +371,88 @@
       content: '';
       position: absolute;
       inset: 0;
-      background: rgba(0,0,0,0.25);
+      background: linear-gradient(180deg, rgba(255,255,255,0.12), rgba(0,0,0,0.3));
     }
 
-    .case-thumb span { position: relative; z-index: 1; text-align: center; line-height: 1.3; }
-    .case-thumb small { font-size: 0.75rem; font-weight: 500; display: block; opacity: 0.8; }
-
-    .case-btn {
-      display: block;
-      margin: 12px 16px 16px;
-      padding: 10px;
-      text-align: center;
-      background: var(--accent);
-      color: white;
-      border-radius: 8px;
-      font-weight: 600;
-      font-size: 0.85rem;
-      text-decoration: none;
-      transition: background 0.2s;
-    }
-
-    .case-btn:hover { background: var(--accent2); }
+    .case-body { padding: 16px 18px 18px; }
+    .case-body h3 { font-size: 1.05rem; font-weight: 800; }
+    .case-body p { font-size: 0.85rem; color: var(--text2); margin-top: 2px; }
 
     /* RATES */
-    .rate-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      padding: 20px 0;
-      border-bottom: 1px solid var(--border);
+    .rates-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 18px;
     }
 
-    .rate-row:last-child { border-bottom: none; }
-    .rate-platform { font-size: 1.15rem; font-weight: 700; }
-    .rates-note { font-size: 0.85rem; color: var(--text2); margin-bottom: 16px; }
+    .rate-card {
+      padding: 26px 24px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      transition: transform 0.2s, border-color 0.2s;
+    }
 
-    .rate-price {
-      font-size: 1.3rem;
-      font-weight: 800;
+    .rate-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+    .rate-card .platform { font-size: 0.95rem; font-weight: 700; color: var(--text2); }
+
+    .rate-card .price {
+      font-size: 2rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
       color: var(--green);
-      white-space: nowrap;
+      margin-top: 4px;
     }
 
-    /* SOCIAL LINKS BAR */
-    .social-links-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      justify-content: center;
-      padding: 32px 0;
-      border-top: 1px solid var(--border);
-    }
+    .rate-card .per { font-size: 0.78rem; color: var(--text2); margin-top: 2px; }
+    .rates-note { font-size: 0.85rem; color: var(--text2); margin-top: 16px; }
 
-    .social-link {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 16px;
-      border-radius: 20px;
-      border: 1px solid var(--border);
-      color: var(--text2);
-      text-decoration: none;
-      font-size: 0.82rem;
-      font-weight: 500;
-      transition: border-color 0.2s, color 0.2s;
-    }
-
-    .social-link:hover { border-color: var(--accent); color: var(--text); }
-    .social-link svg { width: 16px; height: 16px; fill: currentColor; }
-
-    /* ANALYTICS CTA */
-    .analytics-cta {
+    /* ANALYTICS + CONTACT */
+    .closing {
+      margin-top: 64px;
       text-align: center;
-      padding: 48px 24px;
+      padding: 56px 24px;
+      border-radius: var(--radius);
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      box-shadow: var(--shadow);
     }
 
-    .analytics-cta h2 {
-      font-size: 1.6rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
+    .closing h2 { font-size: 1.7rem; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 8px; }
 
-    .analytics-cta p {
+    .closing p {
       color: var(--text2);
       font-size: 0.95rem;
-      margin-bottom: 24px;
+      margin-bottom: 26px;
       max-width: 480px;
       margin-left: auto;
       margin-right: auto;
+    }
+
+    .closing-actions {
+      display: flex;
+      justify-content: center;
+      gap: 14px;
+      flex-wrap: wrap;
     }
 
     .analytics-btn {
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      padding: 16px 40px;
-      background: var(--surface);
-      border: 1px solid var(--border);
+      padding: 14px 32px;
+      background: var(--surface2);
+      border: 1px solid var(--border-soft);
       color: var(--text);
       font-weight: 700;
-      font-size: 1rem;
+      font-size: 0.95rem;
       border-radius: 12px;
       text-decoration: none;
-      transition: transform 0.2s, border-color 0.3s, box-shadow 0.3s;
+      transition: transform 0.2s, border-color 0.2s;
     }
 
-    .analytics-btn:hover {
-      transform: translateY(-2px);
-      border-color: var(--accent);
-      box-shadow: 0 8px 30px rgba(79, 140, 255, 0.15);
-    }
-
-    .analytics-btn svg { width: 20px; height: 20px; }
+    .analytics-btn:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .analytics-btn svg { width: 18px; height: 18px; }
 
     .analytics-btn .live-dot {
       width: 8px;
@@ -400,17 +467,68 @@
       50% { opacity: 0.4; }
     }
 
+    /* SOCIAL LINKS BAR */
+    .social-links-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      padding: 40px 0 8px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 16px;
+      border-radius: 20px;
+      border: 1px solid var(--border-soft);
+      color: var(--text2);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 500;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .social-link:hover { border-color: var(--accent); color: var(--text); }
+    .social-link svg { width: 15px; height: 15px; fill: currentColor; }
+
     /* FOOTER */
     .footer {
       text-align: center;
-      padding: 40px 0;
-      border-top: 1px solid var(--border);
+      padding: 28px 0 48px;
       color: var(--text2);
       font-size: 0.8rem;
     }
 
     .footer a { color: var(--accent); text-decoration: none; }
     .footer a:hover { text-decoration: underline; }
+
+    /* TOAST */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 32px;
+      transform: translate(-50%, 16px);
+      background: var(--surface2);
+      border: 1px solid var(--border-soft);
+      color: var(--text);
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .toast.show { opacity: 1; transform: translate(-50%, 0); }
+    .toast .check { color: var(--green); font-weight: 800; }
 
     /* SCROLL ANIMATIONS */
     .fade-up {
@@ -419,21 +537,16 @@
       transition: opacity 0.6s ease, transform 0.6s ease;
     }
 
-    .fade-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
 
     /* RESPONSIVE */
-    @media (max-width: 640px) {
-      .hero { flex-direction: column; gap: 24px; align-items: center; text-align: center; }
-      .tags { justify-content: center; }
-      .follower-breakdown { justify-content: center; }
-      .total-followers { text-align: center; }
-      .cta-section { text-align: center; }
-      .hero-info h1 { font-size: 1.8rem; }
-      .total-followers-number { font-size: 2.2rem; }
-      .rate-row { flex-direction: column; gap: 4px; }
+    @media (max-width: 680px) {
+      .hero { flex-direction: column; gap: 28px; text-align: center; padding-top: 24px; }
+      .hero-actions, .tags, .hero-location { justify-content: center; }
+      .hero-bio { margin-left: auto; margin-right: auto; }
+      .hero-info h1 { font-size: 2.1rem; }
+      .total-followers-number { font-size: 2.1rem; }
+      .stats-band { padding: 22px 20px; }
     }
   </style>
 </head>
@@ -441,73 +554,101 @@
 
 <div class="container">
 
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-brand"><span class="dot"></span><span id="navHandle"></span></div>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </nav>
+
   <!-- HERO -->
   <section class="hero" id="hero">
-    <img class="hero-photo" src="photo.jpg" alt="Jimmy Maio" />
+    <div class="hero-photo-wrap">
+      <img class="hero-photo" src="photo.jpg" alt="Jimmy Maio" />
+    </div>
     <div class="hero-info">
-      <h1 id="heroHandle"></h1>
+      <div class="hero-eyebrow">Media Kit</div>
+      <h1 id="heroName"></h1>
+      <span class="hero-handle" id="heroHandle"></span>
       <div class="hero-location">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
         <span id="heroLocation"></span>
       </div>
       <div class="tags" id="heroTags"></div>
-
-      <div class="total-followers">
-        <div class="total-followers-label">Total Followers</div>
-        <div class="total-followers-number" id="totalFollowers">0</div>
-        <div class="follower-breakdown" id="followerBreakdown"></div>
-      </div>
-
-      <div class="cta-section">
-        <h3>Collaborate with me!</h3>
-        <p>Send me any additional project details through this contact form.</p>
-        <a href="mailto:hello@jimmymaio.com?subject=Collaboration%20Inquiry" class="cta-btn">Work with me</a>
+      <p class="hero-bio" id="heroBio"></p>
+      <div class="hero-actions">
+        <button class="cta-btn" id="ctaBtn" type="button">Work with me</button>
+        <a class="hero-email" id="heroEmail" href=""></a>
       </div>
     </div>
   </section>
 
+  <!-- STATS -->
+  <section class="stats-band fade-up">
+    <div class="stats-band-top">
+      <div>
+        <div class="total-followers-label">Total Followers</div>
+        <div class="total-followers-number" id="totalFollowers">0</div>
+      </div>
+      <div class="stats-updated" id="statsUpdated"></div>
+    </div>
+    <div class="platform-grid" id="platformGrid"></div>
+  </section>
+
   <!-- ABOUT -->
   <section class="section fade-up">
-    <div class="section-label">About Me</div>
+    <div class="section-label">About</div>
+    <h2 class="section-title">Who I am</h2>
     <p class="about-text" id="aboutText"></p>
-    <p class="about-email">Email: <a id="aboutEmail" href=""></a></p>
   </section>
 
   <!-- BRAND PARTNERS -->
   <section class="section fade-up">
-    <div class="section-label">Brand Partners</div>
+    <div class="section-label">Partnerships</div>
+    <h2 class="section-title">Brands I've worked with</h2>
     <div class="partners-grid" id="partnersGrid"></div>
   </section>
 
-  <!-- RATES CARD -->
+  <!-- CASE STUDIES -->
   <section class="section fade-up">
-    <div class="section-label">Rates Card</div>
-    <p class="rates-note">Based on recommended rates of a channel my size and engagement</p>
-    <div id="ratesContainer"></div>
+    <div class="section-label">Selected Work</div>
+    <h2 class="section-title">Case studies</h2>
+    <div class="cases-grid" id="casesGrid"></div>
   </section>
 
-  <!-- SOCIAL LINKS -->
-  <div class="social-links-bar fade-up" id="socialLinksBar"></div>
-
-  <!-- ANALYTICS CTA -->
+  <!-- RATES -->
   <section class="section fade-up">
-    <div class="analytics-cta">
-      <h2>Live Analytics & Demographics</h2>
-      <p>View real-time follower counts, engagement rates, audience demographics, and platform breakdowns.</p>
+    <div class="section-label">Pricing</div>
+    <h2 class="section-title">Rates card</h2>
+    <div class="rates-grid" id="ratesContainer"></div>
+    <p class="rates-note">Based on recommended rates for a channel of my size and engagement. Custom packages available.</p>
+  </section>
+
+  <!-- CLOSING CTA -->
+  <section class="closing fade-up" id="contact">
+    <h2>Let's collaborate</h2>
+    <p>View real-time follower counts, engagement rates, and audience demographics — or reach out directly to start a conversation.</p>
+    <div class="closing-actions">
+      <button class="cta-btn" id="ctaBtn2" type="button">Work with me</button>
       <a href="https://beacons.ai/notjimmymaio/mediakit" target="_blank" rel="noopener" class="analytics-btn">
         <span class="live-dot"></span>
-        View Live Analytics
+        Live Analytics
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
       </a>
     </div>
   </section>
 
+  <!-- SOCIAL LINKS -->
+  <div class="social-links-bar fade-up" id="socialLinksBar"></div>
+
   <!-- FOOTER -->
   <footer class="footer">
-    <p><a href="mailto:hello@jimmymaio.com">hello@jimmymaio.com</a></p>
+    <p><span id="footerName"></span> · <a id="footerEmail" href=""></a></p>
   </footer>
 
 </div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><span class="check">✓</span><span id="toastMsg"></span></div>
 
 <script>
 const icons = {
@@ -516,6 +657,14 @@ const icons = {
   youtube: '<svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><path fill="var(--bg)" d="M9.545 15.568V8.432L15.818 12z"/></svg>',
   facebook: '<svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>',
   threads: '<svg viewBox="0 0 24 24"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.773.783c-1.022-3.67-3.478-5.483-7.3-5.392h-.262c-2.287.117-4.09 1.036-5.207 2.655C5.736 7.446 5.186 9.5 5.186 12c0 2.5.55 4.555 1.803 6.39 1.117 1.618 2.92 2.537 5.207 2.654h.262c2.078-.047 3.712-.562 4.994-1.574 1.205-.952 2.022-2.344 2.428-4.133l2.76.812c-.532 2.396-1.642 4.313-3.298 5.698-1.826 1.527-4.176 2.23-6.979 2.153h-.177zm6.164-10.904c-.263-3.887-2.506-6.028-6.35-6.028-1.99 0-3.608.697-4.68 2.017C6.26 10.388 5.68 12.04 5.68 14c0 1.96.58 3.612 1.64 4.915 1.072 1.32 2.69 2.017 4.68 2.017 3.844 0 6.087-2.14 6.35-6.028a9.876 9.876 0 00.013-.904 9.876 9.876 0 00-.013-.904z"/></svg>',
+};
+
+const platformNames = {
+  instagram: 'Instagram',
+  tiktok: 'TikTok',
+  youtube: 'YouTube',
+  facebook: 'Facebook',
+  threads: 'Threads',
 };
 
 function formatNum(n) {
@@ -538,9 +687,16 @@ function animateCounter(el, target) {
   requestAnimationFrame(tick);
 }
 
-// Hero
+// Nav + Hero
+document.getElementById('navHandle').textContent = PROFILE.handle;
+document.getElementById('heroName').textContent = PROFILE.name;
 document.getElementById('heroHandle').textContent = PROFILE.handle;
 document.getElementById('heroLocation').textContent = PROFILE.location;
+document.getElementById('heroBio').textContent = PROFILE.bio;
+
+const heroEmail = document.getElementById('heroEmail');
+heroEmail.textContent = PROFILE.email;
+heroEmail.href = 'mailto:' + PROFILE.email;
 
 const tagsEl = document.getElementById('heroTags');
 PROFILE.tags.forEach(t => {
@@ -550,43 +706,68 @@ PROFILE.tags.forEach(t => {
   tagsEl.appendChild(span);
 });
 
+// Stats
 animateCounter(document.getElementById('totalFollowers'), TOTAL_FOLLOWERS);
+document.getElementById('statsUpdated').textContent = 'Updated ' + PROFILE.lastUpdated;
 
-const breakdownEl = document.getElementById('followerBreakdown');
+const platformGrid = document.getElementById('platformGrid');
 Object.entries(SOCIALS).forEach(([key, s]) => {
-  const span = document.createElement('span');
-  span.innerHTML = `${icons[s.icon] || ''} ${formatNum(s.followers)}`;
-  breakdownEl.appendChild(span);
+  const a = document.createElement('a');
+  a.className = 'platform-card';
+  a.href = s.url;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.innerHTML = `
+    ${icons[s.icon] || ''}
+    <span class="count">${formatNum(s.followers)}</span>
+    <span class="label">${platformNames[key] || key}</span>
+  `;
+  platformGrid.appendChild(a);
 });
 
 // About
 document.getElementById('aboutText').textContent = PROFILE.bio;
-const emailLink = document.getElementById('aboutEmail');
-emailLink.textContent = PROFILE.email;
-emailLink.href = 'mailto:' + PROFILE.email;
 
 // Partners
 const partnersEl = document.getElementById('partnersGrid');
 BRAND_PARTNERS.forEach(p => {
-  const wrap = document.createElement('div');
-  wrap.className = 'partner-wrap';
-  wrap.innerHTML = `
-    <div class="partner" style="background:${p.color}">${p.name}</div>
-    <div class="partner-label">${p.name}</div>
+  const chip = document.createElement(p.url ? 'a' : 'div');
+  chip.className = 'partner-chip';
+  if (p.url) {
+    chip.href = p.url;
+    chip.target = '_blank';
+    chip.rel = 'noopener';
+  }
+  chip.innerHTML = `<span class="swatch" style="background:${p.color}"></span>${p.name}`;
+  partnersEl.appendChild(chip);
+});
+
+// Case studies
+const casesEl = document.getElementById('casesGrid');
+CASE_STUDIES.forEach(c => {
+  const card = document.createElement('div');
+  card.className = 'case-card';
+  card.innerHTML = `
+    <div class="case-thumb" style="background:${c.color}"></div>
+    <div class="case-body">
+      <h3>${c.title}</h3>
+      <p>${c.subtitle}</p>
+    </div>
   `;
-  partnersEl.appendChild(wrap);
+  casesEl.appendChild(card);
 });
 
 // Rates
 const ratesEl = document.getElementById('ratesContainer');
 RATES.forEach(r => {
-  const row = document.createElement('div');
-  row.className = 'rate-row';
-  row.innerHTML = `
-    <div class="rate-platform">${r.platform}</div>
-    <div class="rate-price">${r.price}</div>
+  const card = document.createElement('div');
+  card.className = 'rate-card';
+  card.innerHTML = `
+    <div class="platform">${r.platform}</div>
+    <div class="price">${r.price}</div>
+    <div class="per">per sponsored post</div>
   `;
-  ratesEl.appendChild(row);
+  ratesEl.appendChild(card);
 });
 
 // Social links
@@ -600,6 +781,37 @@ Object.entries(SOCIALS).forEach(([key, s]) => {
   a.innerHTML = `${icons[s.icon] || ''} ${s.handle}`;
   socialBar.appendChild(a);
 });
+
+// Footer
+document.getElementById('footerName').textContent = PROFILE.name;
+const footerEmail = document.getElementById('footerEmail');
+footerEmail.textContent = PROFILE.email;
+footerEmail.href = 'mailto:' + PROFILE.email;
+
+// "Work with me" — copies email (always works) and opens mail app if available
+const toast = document.getElementById('toast');
+const toastMsg = document.getElementById('toastMsg');
+let toastTimer;
+
+function showToast(msg) {
+  toastMsg.textContent = msg;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 3500);
+}
+
+async function workWithMe() {
+  try {
+    await navigator.clipboard.writeText(PROFILE.email);
+    showToast('Email copied: ' + PROFILE.email);
+  } catch {
+    showToast('Email me at ' + PROFILE.email);
+  }
+  window.location.href = 'mailto:' + PROFILE.email + '?subject=' + encodeURIComponent('Collaboration Inquiry');
+}
+
+document.getElementById('ctaBtn').addEventListener('click', workWithMe);
+document.getElementById('ctaBtn2').addEventListener('click', workWithMe);
 
 // Scroll animations
 const observer = new IntersectionObserver((entries) => {
