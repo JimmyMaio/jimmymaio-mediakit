@@ -1,6 +1,6 @@
 // ============================================================
 // UPDATE YOUR STATS HERE — just edit the numbers and redeploy
-// Last updated: 2026-05-20
+// Last updated: 2026-12-13
 // ============================================================
 
 
@@ -12,32 +12,33 @@ const PROFILE = {
   tags: ["Education", "News & Politics", "Technology & Science"],
   email: "hello@jimmymaio.com",
   bio: "I create content on culture, economy, and even food.",
-  lastUpdated: "2026-05-20",
+  aboutText: "Based in Washington, D.C., I make short-form video about the stories shaping how people live — culture, economics, and food. I've partnered with brands like PBS, Kalshi, and Tabelog to reach an engaged audience across TikTok, Instagram, YouTube, and beyond.",
+  lastUpdated: "2026-12-13",
 };
 
 const SOCIALS = {
   instagram: {
     url: "https://instagram.com/notjimmymaio",
     handle: "@notjimmymaio",
-    followers: 110600,
+    followers: 135900,
     icon: "instagram",
   },
   tiktok: {
     url: "https://tiktok.com/@notjimmymaio",
     handle: "@notjimmymaio",
-    followers: 175500,
+    followers: 209600,
     icon: "tiktok",
   },
   youtube: {
     url: "https://youtube.com/@notjimmymaio",
     handle: "@notjimmymaio",
-    followers: 32100,
+    followers: 49200,
     icon: "youtube",
   },
   facebook: {
     url: "https://www.facebook.com/profile.php?id=61557535934637",
     handle: "notjimmymaio",
-    followers: 4400,
+    followers: 61600,
     icon: "facebook",
   },
   threads: {
@@ -48,7 +49,7 @@ const SOCIALS = {
   },
 };
 
-const TOTAL_FOLLOWERS = 324500;
+const TOTAL_FOLLOWERS = 456400;
 
 const RATES = [
   {
