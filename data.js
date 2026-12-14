@@ -53,18 +53,18 @@ const TOTAL_FOLLOWERS = 456400;
 
 const RATES = [
   {
-    platform: "Instagram",
-    price: "$2,500",
+    platform: "Instagram Reel",
+    price: "$2,500 - $5,000",
     note: "Based on recommended rates of a channel my size and engagement",
   },
   {
-    platform: "YouTube",
-    price: "$1,500",
+    platform: "TikTok Video",
+    price: "$1,500 - $3,000",
     note: "Based on recommended rates of a channel my size and engagement",
   },
   {
-    platform: "TikTok",
-    price: "$2,000",
+    platform: "YouTube Dedicated long-form video",
+    price: "$5,000 - $7,000",
     note: "Based on recommended rates of a channel my size and engagement",
   },
 ];
